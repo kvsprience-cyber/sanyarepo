@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RecycleRight | Turning Waste into Worth</title>
+  <meta name="description" content="Simple recycling awareness for everyone. Learn what to recycle, how to prepare items, and why it matters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">RecycleRight</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#awareness">Awareness</a></li>
+      <li><a href="#materials">Materials</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#calculator">Impact</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header class="hero">
+    <h1>Turning Waste into Worth</h1>
+    <p class="hero-tagline">Simple recycling awareness for households, schools, and communities.</p>
+    <a href="#awareness" class="btn btn-primary">Start Learning</a>
+  </header>
+
+  <main>
+    <!-- Feature 1: Recycling Awareness Section -->
+    <section class="section awareness" id="awareness">
+      <h2>Why Recycling Matters</h2>
+      <p class="section-intro">Understanding recycling in simple terms helps us take action. Here’s what you need to know.</p>
+
+      <div class="awareness-cards">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">♻️</span>
+          <h3>What Is Recycling?</h3>
+          <p>Recycling means turning used items into new products instead of throwing them away. Paper becomes new paper, plastic bottles become new bottles—and we save resources and energy in the process.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">🌍</span>
+          <h3>How It Helps the Environment</h3>
+          <p>Recycling reduces landfill waste, saves trees and water, cuts down greenhouse gases, and protects wildlife. Every item you recycle keeps materials in use and out of nature.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">💰</span>
+          <h3>How It Helps the Economy</h3>
+          <p>Recycling creates jobs, reduces the cost of raw materials, and supports local recycling programs. It turns waste into value—for communities and businesses alike.</p>
+        </article>
+        <article class="card card-warning">
+          <span class="card-icon" aria-hidden="true">⚠️</span>
+          <h3>When We Don’t Recycle</h3>
+          <p>Landfills overflow, natural resources are wasted, pollution increases, and we miss economic benefits. Valuable materials end up buried instead of reused. The choice to recycle matters every day.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Feature 2: Recyclable Materials Guide -->
+    <section class="section materials" id="materials">
+      <h2>Recyclable Materials Guide</h2>
+      <p class="section-intro">Browse by category. Each section explains what to recycle, how to prepare it, and what to avoid.</p>
+
+      <div class="materials-tabs">
+        <button class="tab-btn active" data-tab="paper">Paper & Cardboard</button>
+        <button class="tab-btn" data-tab="plastic">Plastic</button>
+        <button class="tab-btn" data-tab="glass-metal">Glass & Metals</button>
+        <button class="tab-btn" data-tab="ewaste">E‑waste & Special</button>
+      </div>
+
+      <div class="tab-content active" id="paper">
+        <h3>Paper & Cardboard</h3>
+        <div class="guide-grid">
+          <div class="guide-item">
+            <h4>✅ Can Recycle</h4>
+            <ul>
+              <li>Newspapers, magazines, junk mail</li>
+              <li>Cardboard boxes (flattened)</li>
+              <li>Paper bags, cereal boxes</li>
+              <li>Office paper, envelopes</li>
+              <li>Egg cartons (paper)</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>🧹 How to Prepare</h4>
+            <ul>
+              <li>Remove plastic wrappers</li>
+              <li>Flatten cardboard to save space</li>
+              <li>Keep dry; wet paper often can’t be recycled</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>❌ Cannot Recycle</h4>
+            <ul>
+              <li>Used tissues, napkins, paper towels</li>
+              <li>Greasy pizza boxes (tear off clean parts)</li>
+              <li>Waxed paper, laminated paper</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>📍 Where</h4>
+            <p>Curbside bins, local drop-off, school or workplace programs. Check your area’s rules.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="plastic">
+        <h3>Plastic Types & Symbols</h3>
+        <div class="plastic-symbols">
+          <div class="symbol-card"><span>1</span> PET – bottles, food containers</div>
+          <div class="symbol-card"><span>2</span> HDPE – milk jugs, detergent bottles</div>
+          <div class="symbol-card"><span>5</span> PP – yogurt cups, bottle caps</div>
+        </div>
+        <p class="note">Many programs accept #1, #2, and #5. Others vary—always check locally.</p>
+        <div class="guide-grid">
+          <div class="guide-item">
+            <h4>✅ Can Recycle</h4>
+            <ul>
+              <li>Plastic bottles (water, soda, shampoo)</li>
+              <li>Milk jugs, detergent bottles</li>
+              <li>Clean food containers</li>
+              <li>Plastic tubs (#5)</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>🧹 How to Prepare</h4>
+            <ul>
+              <li>Rinse and remove lids (if required)</li>
+              <li>Flatten when possible</li>
+              <li>No food residue</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>❌ Cannot Recycle</h4>
+            <ul>
+              <li>Plastic bags (return to stores)</li>
+              <li>Styrofoam, straws</li>
+              <li>Plastic wrap, cling film</li>
+              <li>Dirty or greasy plastics</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>📍 Where</h4>
+            <p>Curbside where accepted, grocery store drop-off for bags, or local facilities.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="glass-metal">
+        <h3>Glass & Metals</h3>
+        <div class="guide-grid">
+          <div class="guide-item">
+            <h4>✅ Can Recycle</h4>
+            <ul>
+              <li>Glass bottles and jars</li>
+              <li>Aluminum cans</li>
+              <li>Steel/tin cans</li>
+              <li>Metal food containers</li>
+              <li>Clean aluminum foil</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>🧹 How to Prepare</h4>
+            <ul>
+              <li>Rinse containers</li>
+              <li>Remove lids (separate if needed)</li>
+              <li>Don’t break glass; keep whole</li>
+              <li>Flatten foil for easier sorting</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>❌ Cannot Recycle</h4>
+            <ul>
+              <li>Broken glass, mirrors</li>
+              <li>Ceramics, Pyrex</li>
+              <li>Light bulbs (special disposal)</li>
+              <li>Painted or coated metals</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>📍 Where</h4>
+            <p>Curbside programs, bottle depots, scrap metal yards. Glass often has separate bins.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="ewaste">
+        <h3>E‑waste & Special Recyclables</h3>
+        <div class="guide-grid">
+          <div class="guide-item">
+            <h4>✅ Can Recycle (Special Handling)</h4>
+            <ul>
+              <li>Phones, tablets, laptops</li>
+              <li>Batteries (separate collection)</li>
+              <li>TVs, monitors</li>
+              <li>Cables, chargers</li>
+              <li>Small appliances</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>🧹 How to Prepare</h4>
+            <ul>
+              <li>Remove batteries if possible</li>
+              <li>Wipe personal data from devices</li>
+              <li>Don’t throw in regular bins</li>
+              <li>Keep cables with devices</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>❌ Never in Regular Bins</h4>
+            <ul>
+              <li>Batteries (fire risk)</li>
+              <li>Light bulbs, CFLs</li>
+              <li>Electronics</li>
+            </ul>
+          </div>
+          <div class="guide-item">
+            <h4>📍 Where</h4>
+            <p>E‑waste drop-offs, retailer take-back, battery recycling kiosks. Search “e-waste recycling near me.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature 3: Interactive Quiz -->
+    <section class="section quiz-section" id="quiz">
+      <h2>Can This Be Recycled?</h2>
+      <p class="section-intro">Test your knowledge. Pick an answer—there’s no pressure, just learning.</p>
+
+      <div class="quiz-container" id="quizContainer">
+        <div class="quiz-progress" id="quizProgress">
+          <span id="quizCounter">Question 1 of 6</span>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+        <div class="quiz-question" id="quizQuestion"></div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="btn btn-secondary" id="quizNext" style="display:none;">Next</button>
+      </div>
+      <div class="quiz-results" id="quizResults" style="display:none;">
+        <h3>You scored <span id="quizScore">0</span> out of 6!</h3>
+        <p id="quizMessage"></p>
+        <button class="btn btn-primary" id="quizRestart">Try Again</button>
+      </div>
+    </section>
+
+    <!-- Feature 4: Impact Calculator -->
+    <section class="section calculator-section" id="calculator">
+      <h2>Your Recycling Impact</h2>
+      <p class="section-intro">See what happens when you recycle. Pick items you recycle in a typical week.</p>
+
+      <div class="calculator-container">
+        <div class="calculator-inputs">
+          <label><input type="number" id="plasticBottles" value="0" min="0" max="50"> Plastic bottles</label>
+          <label><input type="number" id="aluminumCans" value="0" min="0" max="50"> Aluminum cans</label>
+          <label><input type="number" id="paperItems" value="0" min="0" max="50"> Paper/cardboard items</label>
+          <label><input type="number" id="glassJars" value="0" min="0" max="50"> Glass jars/bottles</label>
+          <button class="btn btn-primary" id="calcBtn">See My Impact</button>
+        </div>
+        <div class="calculator-output" id="calcOutput">
+          <div class="impact-card" id="impactEnergy">
+            <span class="impact-value" id="energyValue">—</span>
+            <span class="impact-label">Hours of TV saved</span>
+          </div>
+          <div class="impact-card" id="impactTrees">
+            <span class="impact-value" id="treesValue">—</span>
+            <span class="impact-label">Trees equivalent</span>
+          </div>
+          <div class="impact-card" id="impactWater">
+            <span class="impact-value" id="waterValue">—</span>
+            <span class="impact-label">Gallons water saved</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature 5: FAQ -->
+    <section class="section faq-section" id="faq">
+      <h2>Common Questions</h2>
+      <p class="section-intro">Quick answers in everyday language.</p>
+
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>What does the recycling symbol ♻️ mean?</summary>
+          <p>The chasing arrows mean “recyclable.” The number inside (1–7) tells you the plastic type. Not all numbered plastics are accepted everywhere—check your local program.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Should I remove labels from bottles?</summary>
+          <p>Usually no. Most facilities can handle labels. Focus on rinsing and removing caps if your program asks. When in doubt, check your area’s guidelines.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Can I recycle pizza boxes?</summary>
+          <p>Often yes—but only the clean parts. If the bottom is greasy, tear it off and recycle the top. Greasy paper can contaminate batches.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Where do plastic bags go?</summary>
+          <p>Don’t put them in curbside bins—they jam machines. Many grocery stores have bag collection bins. Or reuse them at home.</p>
+        </details>
+        <details class="faq-item">
+          <summary>What if I’m not sure if something is recyclable?</summary>
+          <p>When in doubt, leave it out. Wrong items can spoil a whole batch. Check your local program’s list or call them. It’s okay to ask.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Why does recycling differ by area?</summary>
+          <p>Different places have different facilities and markets. What’s recycled in one town may not be in another. Always follow your local rules.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>RecycleRight</strong> — Turning Waste into Worth</p>
+    <p>No sign-up required. Use this guide anytime, anywhere.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
